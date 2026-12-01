@@ -4,8 +4,9 @@
 
 สร้าง Data Catalog, Data Dictionary, ERD และเอกสารสำหรับ AI Agent จาก Schema Metadata ที่ผ่านการรับรองเท่านั้น
 
-- Version 2.0.0 · Catalog status Ready
-- [Installable ZIP](https://github.com/codelv8-org/skill-privacy-first-database-documentation-builder/releases/download/v2.0.0/privacy-first-database-documentation-builder-2.0.0.zip) · [SHA-256](https://github.com/codelv8-org/skill-privacy-first-database-documentation-builder/releases/download/v2.0.0/privacy-first-database-documentation-builder-2.0.0.zip.sha256)
+- Version 2.0.1 · Catalog status Ready
+- Packaging patch: Codex paths now match the catalog; skill files are unchanged from v2.0.0.
+- [Installable ZIP](https://github.com/codelv8-org/skill-privacy-first-database-documentation-builder/releases/download/v2.0.1/privacy-first-database-documentation-builder-2.0.1.zip) · [SHA-256](https://github.com/codelv8-org/skill-privacy-first-database-documentation-builder/releases/download/v2.0.1/privacy-first-database-documentation-builder-2.0.1.zip.sha256)
 - [Skill instructions](skills/privacy-first-database-documentation-builder/SKILL.md) · [Original catalog source](https://github.com/codelv8-org/skills/tree/aeacb00152863d9fd89a0d80d8a8be84fccc55b2/skills/privacy-first-database-documentation-builder)
 
 
@@ -17,7 +18,7 @@ Extract the ZIP and copy the entire privacy-first-database-documentation-builder
 | --- | --- | --- |
 | antigravity | .agent/skills | ~/.gemini/config/skills |
 | claude-code | .claude/skills | ~/.claude/skills |
-| codex | .agents/skills | ~/.agents/skills |
+| codex | .codex/skills | ~/.codex/skills |
 
 Start a new session in the target workspace. Check the skill instructions for optional runtimes, assets, and version requirements.
 
